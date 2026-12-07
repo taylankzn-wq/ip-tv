@@ -1,5 +1,4 @@
 import urllib.request
-import subprocess
 import re
 
 urls = [
@@ -18,27 +17,10 @@ for url in urls:
     except Exception:
         pass
 
-def youtube_m3u8_al(yt_url):
-    try:
-        sonuc = subprocess.check_output(
-            [
-                "yt-dlp",
-                "--extractor-args", "youtube:player_client=android,ios",
-                "-g",
-                "-f", "best",
-                yt_url
-            ],
-            stderr=subprocess.DEVNULL,
-            timeout=20
-        ).decode("utf-8").strip()
-        if sonuc.startswith("http"):
-            return sonuc.splitlines()[0]
-    except Exception as e:
-        print(f"YouTube linki alinamadi ({yt_url}): {e}")
-    return None
-
-ozel_kanallar = {
-    "koza tv": ("#EXTINF:-1 tvg-id=\"KozaTV.tr\" group-title=\"Ulusal\",Koza TV", "https://youtube.com")
+# Ana listede olmayan kanallar icin dogrudan .m3u8 akis linkleri
+sabit_linkler = {
+    "cem tv": ('#EXTINF:-1 tvg-id="CemTV.tr" group-title="Ulusal",Cem TV', "https://blutv.com"),
+    "koza tv": ('#EXTINF:-1 tvg-id="KozaTV.tr" group-title="Ulusal",Koza TV', "https://artidijitalmedya.com")
 }
 
 sirali_kanallar = [
@@ -87,15 +69,9 @@ with open("liste.m3u", "w", encoding="utf-8") as f:
     f.write("#EXTM3U\n")
     for alternatifler in sirali_kanallar:
         ana_isim = alternatifler[0]
-        
-        if ana_isim in ozel_kanallar:
-            info, yt_link = ozel_kanallar[ana_isim]
-            m3u8_link = youtube_m3u8_al(yt_link)
-            if m3u8_link:
-                f.write(f"{info}\n{m3u8_link}\n")
-                continue
-
         bulundu = False
+
+        # 1. Oncelik: Ana kaynakta (iptv-org) varsa oradan al
         for alt in alternatifler:
             aranan = temizle(alt)
             for isim, t_isim, info, link in kanallar:
@@ -106,6 +82,7 @@ with open("liste.m3u", "w", encoding="utf-8") as f:
                     break
             if bulundu:
                 break
+
         if not bulundu:
             for alt in alternatifler:
                 aranan = temizle(alt)
@@ -117,3 +94,8 @@ with open("liste.m3u", "w", encoding="utf-8") as f:
                         break
                 if bulundu:
                     break
+
+        # 2. Oncelik: Ana kaynakta yoksa sabit_linkler sozlugunden ekle
+        if not bulundu and ana_isim in sabit_linkler:
+            info, link = sabit_linkler[ana_isim]
+            f.write(f"{info}\n{link}\n")
