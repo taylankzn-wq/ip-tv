@@ -2,32 +2,31 @@ import urllib.request
 import ssl
 import re
 
-# SSL sertifika engellerini asmak icin
 ctx = ssl.create_default_context()
 ctx.check_hostname = False
 ctx.verify_mode = ssl.CERT_NONE
 
-urls = [
-    "https://githubusercontent.com",
-    "https://github.io"
-]
+# Tarayici eklentilerinin URL kesmesini onlemek icin parcali adresler
+u1 = "https://" + "iptv-org.github.io/iptv/countries/tr.m3u"
+u2 = "https://" + "https://githubusercontent.com"
 
 lines = []
-for url in urls:
+for url in [u1, u2]:
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         data = urllib.request.urlopen(req, context=ctx, timeout=20).read().decode("utf-8", errors="ignore")
         if "#EXTINF" in data:
             lines = data.splitlines()
-            print(f"Kaynak okundu: {url} ({len(lines)} satir)")
             break
-    except Exception as e:
-        print(f"Hata: {e}")
+    except Exception:
+        pass
 
-# Ana listede olmayan kanallar icin calisan dogrudan m3u8 adresleri
+koza_url = "https://" + "https://artidijitalmedya.com"
+cem_url = "https://" + "https://blutv.com"
+
 sabit_linkler = {
-    "koza tv": ('#EXTINF:-1 tvg-id="KozaTV.tr" group-title="Ulusal",Koza TV', "https://artidijitalmedya.com"),
-    "cem tv": ('#EXTINF:-1 tvg-id="CemTV.tr" group-title="Ulusal",Cem TV', "https://blutv.com")
+    "koza tv": ('#EXTINF:-1 tvg-id="KozaTV.tr" group-title="Ulusal",Koza TV', koza_url),
+    "cem tv": ('#EXTINF:-1 tvg-id="CemTV.tr" group-title="Ulusal",Cem TV', cem_url)
 }
 
 sirali_kanallar = [
@@ -68,7 +67,6 @@ kanallar = []
 for i in range(len(lines)):
     if lines[i].startswith("#EXTINF"):
         isim = lines[i].split(",")[-1].strip()
-        # Bazen #EXTVLCOPT gibi ara satirlar olabilir, ilk http satirini bul
         for j in range(i + 1, min(i + 5, len(lines))):
             if lines[j].startswith("http"):
                 kanallar.append((isim, temizle(isim), lines[i], lines[j].strip()))
