@@ -1,4 +1,3 @@
-yaml
 name: IPTV Listesi Guncelle
 
 on:
@@ -24,7 +23,6 @@ jobs:
           req = urllib.request.urlopen(url)
           lines = req.read().decode("utf-8").splitlines()
 
-          # SIZIN BELIRLEDIGINIZ TAM SIRALAMA (Alternatif yazimlarla birlikte)
           sirali_kanallar = [
               ["trt 1", "trt1"],
               ["trt haber"],
@@ -72,7 +70,6 @@ jobs:
                   bulundu = False
                   for alt in alternatifler:
                       aranan = temizle(alt)
-                      # Once tam eslesme ara
                       for isim, t_isim, info, link in kanallar:
                           if aranan == t_isim and link not in eklenen_linkler:
                               f.write(f"{info}\n{link}\n")
@@ -81,7 +78,6 @@ jobs:
                               break
                       if bulundu:
                           break
-                  # Tam eslesme yoksa icinde geceni ara
                   if not bulundu:
                       for alt in alternatifler:
                           aranan = temizle(alt)
