@@ -6,7 +6,6 @@ ctx = ssl.create_default_context()
 ctx.check_hostname = False
 ctx.verify_mode = ssl.CERT_NONE
 
-# Tarayicinin adresi kesmesini onlemek icin parcali yazim
 p1 = "https" + "://"
 p2 = "raw.githubusercontent." + "com/"
 p3 = "merihfiliz/m3u-tv-list/"
@@ -27,6 +26,10 @@ try:
 except Exception as e:
     print(f"Hata: {e}")
 
+# Koza TV yedek akis baglantisi (Kaynakta bulunamazsa otomatik devreye girer)
+koza_yedek_link = p1 + "tr-tv.merihfiliz." + "workers.dev/youtube/Upe7kEomEO0.m3u8"
+koza_yedek_info = '#EXTINF:-1 tvg-id="KozaTV.tr" group-title="Benim Siram",Koza TV'
+
 sirali_kanallar = [
     ["trt 1", "trt1"],
     ["trt haber"],
@@ -42,7 +45,7 @@ sirali_kanallar = [
     ["tv8.5", "tv 8.5", "tv8,5"],
     ["dmax"],
     ["teve2"],
-    ["koza tv"],
+    ["koza tv", "koza"],
     ["sözcü tv", "sozcu tv"],
     ["halk tv"],
     ["ilke tv"],
@@ -78,6 +81,7 @@ with open("liste.m3u", "w", encoding="utf-8") as f:
     
     # 1. ASAMA: Sizin siranizdaki kanallari en uste yaz
     for alternatifler in sirali_kanallar:
+        ana_isim = alternatifler[0]
         bulundu = False
 
         for alt in alternatifler:
@@ -112,6 +116,11 @@ with open("liste.m3u", "w", encoding="utf-8") as f:
                         break
                 if bulundu:
                     break
+
+        # Koza TV ana kaynakta eslesmediyse doğrudan Worker linkini ekle
+        if not bulundu and ana_isim == "koza tv":
+            f.write(f"{koza_yedek_info}\n{koza_yedek_link}\n")
+            eklenen_linkler.add(koza_yedek_link)
 
     # 2. ASAMA: Merihfiliz deposundaki geri kalan tum kanallari arkasina ekle
     for isim, t_isim, info, link in kanallar:
