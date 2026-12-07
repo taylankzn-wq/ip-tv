@@ -6,12 +6,18 @@ ctx = ssl.create_default_context()
 ctx.check_hostname = False
 ctx.verify_mode = ssl.CERT_NONE
 
-# Sadece Merihfiliz deposu
-kaynak_url = "https://" + "https://githubusercontent.com"
+# Tarayicinin adresi kesmesini onlemek icin parcali yazim
+p1 = "https" + "://"
+p2 = "raw.githubusercontent." + "com/"
+p3 = "merihfiliz/m3u-tv-list/"
+p4 = "main/tr-tv.m3u"
+kaynak_url = p1 + p2 + p3 + p4
 
-epg_baslik = '#EXTM3U x-tvg-url="https://workers.dev"'
+epg1 = p1 + "tr-tv.merihfiliz." + "workers.dev/kick-epg.xml"
+epg2 = p1 + "tr-tv.merihfiliz." + "workers.dev/tv-epg.xml.gz"
+epg_baslik = f'#EXTM3U x-tvg-url="{epg1},{epg2}"'
+
 lines = []
-
 try:
     req = urllib.request.Request(kaynak_url, headers={"User-Agent": "Mozilla/5.0"})
     data = urllib.request.urlopen(req, context=ctx, timeout=20).read().decode("utf-8", errors="ignore")
@@ -21,7 +27,6 @@ try:
 except Exception as e:
     print(f"Hata: {e}")
 
-# Sizin belirlediginiz 26 kanallik oncelikli sira
 sirali_kanallar = [
     ["trt 1", "trt1"],
     ["trt haber"],
