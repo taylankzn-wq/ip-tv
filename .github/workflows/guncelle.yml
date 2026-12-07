@@ -1,0 +1,103 @@
+yaml
+name: IPTV Listesi Guncelle
+
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Listeyi Olustur ve Sirala
+        run: |
+          python3 -c '
+          import urllib.request
+          import re
+
+          url = "https://github.io"
+          req = urllib.request.urlopen(url)
+          lines = req.read().decode("utf-8").splitlines()
+
+          # SIZIN BELIRLEDIGINIZ TAM SIRALAMA (Alternatif yazimlarla birlikte)
+          sirali_kanallar = [
+              ["trt 1", "trt1"],
+              ["trt haber"],
+              ["trt spor"],
+              ["trt belgesel"],
+              ["show tv"],
+              ["atv"],
+              ["kanal d"],
+              ["star tv"],
+              ["now", "now tv"],
+              ["kanal 7"],
+              ["tv8", "tv 8"],
+              ["tv8.5", "tv 8.5", "tv8,5"],
+              ["dmax"],
+              ["teve2"],
+              ["koza tv"],
+              ["sözcü tv", "sozcu tv"],
+              ["halk tv"],
+              ["ilke tv"],
+              ["cnn türk", "cnn turk"],
+              ["habertürk", "haberturk", "haber türk"],
+              ["ntv"],
+              ["cem tv"],
+              ["sercem tv"],
+              ["doğu anadolu tv", "d anadolu tv", "d. anadolu tv"],
+              ["can tv"],
+              ["yıldız tv", "yildiz tv", "yıldız en", "yildiz en"]
+          ]
+
+          def temizle(metin):
+              tr_map = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosucgiosu")
+              return re.sub(r"[^a-z0-9]", "", metin.translate(tr_map).lower())
+
+          kanallar = []
+          for i in range(len(lines)):
+              if lines[i].startswith("#EXTINF"):
+                  isim = lines[i].split(",")[-1].strip()
+                  if i + 1 < len(lines) and lines[i+1].startswith("http"):
+                      kanallar.append((isim, temizle(isim), lines[i], lines[i+1]))
+
+          eklenen_linkler = set()
+          with open("liste.m3u", "w", encoding="utf-8") as f:
+              f.write("#EXTM3U\n")
+              for alternatifler in sirali_kanallar:
+                  bulundu = False
+                  for alt in alternatifler:
+                      aranan = temizle(alt)
+                      # Once tam eslesme ara
+                      for isim, t_isim, info, link in kanallar:
+                          if aranan == t_isim and link not in eklenen_linkler:
+                              f.write(f"{info}\n{link}\n")
+                              eklenen_linkler.add(link)
+                              bulundu = True
+                              break
+                      if bulundu:
+                          break
+                  # Tam eslesme yoksa icinde geceni ara
+                  if not bulundu:
+                      for alt in alternatifler:
+                          aranan = temizle(alt)
+                          for isim, t_isim, info, link in kanallar:
+                              if aranan in t_isim and link not in eklenen_linkler:
+                                  f.write(f"{info}\n{link}\n")
+                                  eklenen_linkler.add(link)
+                                  bulundu = True
+                                  break
+                          if bulundu:
+                              break
+          '
+      - name: Degisiklikleri Kaydet
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add liste.m3u
+          git commit -m "Liste guncellendi" || exit 0
+          git push
