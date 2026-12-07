@@ -20,8 +20,8 @@ jobs:
           import re
 
           url = "https://github.io"
-          req = urllib.request.urlopen(url)
-          lines = req.read().decode("utf-8").splitlines()
+          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+          lines = urllib.request.urlopen(req).read().decode("utf-8").splitlines()
 
           sirali_kanallar = [
               ["trt 1", "trt1"],
@@ -53,6 +53,7 @@ jobs:
           ]
 
           def temizle(metin):
+              metin = re.sub(r"\(.*?\)|\[.*?\]", "", metin)
               tr_map = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosucgiosu")
               return re.sub(r"[^a-z0-9]", "", metin.translate(tr_map).lower())
 
