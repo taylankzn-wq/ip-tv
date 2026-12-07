@@ -21,7 +21,7 @@ for url in [u1, u2]:
     except Exception:
         pass
 
-koza_url = "https://" + "https://artidijitalmedya.com"
+koza_url = "https://" + "https://www.youtube.com/watch?v=Upe7kEomEO0"
 cem_url = "https://" + "https://blutv.com"
 
 sabit_linkler = {
