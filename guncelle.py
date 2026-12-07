@@ -18,22 +18,27 @@ for url in urls:
     except Exception:
         pass
 
-# YouTube canli yayinindan guncel m3u8 linki ceken fonksiyon
 def youtube_m3u8_al(yt_url):
     try:
         sonuc = subprocess.check_output(
-            ["yt-dlp", "-g", "-f", "best", yt_url],
-            stderr=subprocess.DEVNULL
+            [
+                "yt-dlp",
+                "--extractor-args", "youtube:player_client=android,ios",
+                "-g",
+                "-f", "best",
+                yt_url
+            ],
+            stderr=subprocess.DEVNULL,
+            timeout=20
         ).decode("utf-8").strip()
         if sonuc.startswith("http"):
             return sonuc.splitlines()[0]
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"YouTube linki alinamadi ({yt_url}): {e}")
     return None
 
-# Ozel YouTube canli yayin kanallari
 ozel_kanallar = {
-    "koza tv": ("#EXTINF:-1 tvg-id=\"KozaTV.tr\" group-title=\"Ulusal\",Koza TV", "https://www.youtube.com/watch?v=Upe7kEomEO0")
+    "koza tv": ("#EXTINF:-1 tvg-id=\"KozaTV.tr\" group-title=\"Ulusal\",Koza TV", "https://youtube.com")
 }
 
 sirali_kanallar = [
@@ -83,7 +88,6 @@ with open("liste.m3u", "w", encoding="utf-8") as f:
     for alternatifler in sirali_kanallar:
         ana_isim = alternatifler[0]
         
-        # Eger kanal ozel YouTube listesinde tanimliysa oradan cek
         if ana_isim in ozel_kanallar:
             info, yt_link = ozel_kanallar[ana_isim]
             m3u8_link = youtube_m3u8_al(yt_link)
