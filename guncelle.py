@@ -1,8 +1,9 @@
 import urllib.request
+import subprocess
 import re
 
 urls = [
-    "https://iptv-org.github.io/iptv/countries/tr.m3u",
+    "https://github.io",
     "https://githubusercontent.com"
 ]
 
@@ -13,10 +14,27 @@ for url in urls:
         data = urllib.request.urlopen(req, timeout=15).read().decode("utf-8")
         if "#EXTINF" in data:
             lines = data.splitlines()
-            print(f"Basarili kaynak: {url}, toplam satir: {len(lines)}")
             break
-    except Exception as e:
-        print(f"Hata ({url}): {e}")
+    except Exception:
+        pass
+
+# YouTube canli yayinindan guncel m3u8 linki ceken fonksiyon
+def youtube_m3u8_al(yt_url):
+    try:
+        sonuc = subprocess.check_output(
+            ["yt-dlp", "-g", "-f", "best", yt_url],
+            stderr=subprocess.DEVNULL
+        ).decode("utf-8").strip()
+        if sonuc.startswith("http"):
+            return sonuc.splitlines()[0]
+    except Exception:
+        pass
+    return None
+
+# Ozel YouTube canli yayin kanallari
+ozel_kanallar = {
+    "koza tv": ("#EXTINF:-1 tvg-id=\"KozaTV.tr\" group-title=\"Ulusal\",Koza TV", "https://www.youtube.com/watch?v=Upe7kEomEO0")
+}
 
 sirali_kanallar = [
     ["trt 1", "trt1"],
@@ -59,12 +77,20 @@ for i in range(len(lines)):
         if i + 1 < len(lines) and lines[i+1].startswith("http"):
             kanallar.append((isim, temizle(isim), lines[i], lines[i+1]))
 
-print(f"Bulunan toplam kanal sayisi: {len(kanallar)}")
-
 eklenen_linkler = set()
 with open("liste.m3u", "w", encoding="utf-8") as f:
     f.write("#EXTM3U\n")
     for alternatifler in sirali_kanallar:
+        ana_isim = alternatifler[0]
+        
+        # Eger kanal ozel YouTube listesinde tanimliysa oradan cek
+        if ana_isim in ozel_kanallar:
+            info, yt_link = ozel_kanallar[ana_isim]
+            m3u8_link = youtube_m3u8_al(yt_link)
+            if m3u8_link:
+                f.write(f"{info}\n{m3u8_link}\n")
+                continue
+
         bulundu = False
         for alt in alternatifler:
             aranan = temizle(alt)
@@ -87,5 +113,3 @@ with open("liste.m3u", "w", encoding="utf-8") as f:
                         break
                 if bulundu:
                     break
-
-print(f"Listeye eklenen kanal sayisi: {len(eklenen_linkler)}")
