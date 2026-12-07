@@ -2,7 +2,7 @@ name: IPTV Listesi Guncelle
 
 on:
   schedule:
-    - cron: '0 */5 * * *'
+    - cron: '0 4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -13,8 +13,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Araclari Kur
-        run: pip install --upgrade yt-dlp --break-system-packages || true
       - name: Listeyi Olustur
         run: python3 guncelle.py
       - name: Degisiklikleri Kaydet
