@@ -26,9 +26,9 @@ try:
 except Exception as e:
     print(f"Hata: {e}")
 
-# Koza TV yedek akis baglantisi (Kaynakta bulunamazsa otomatik devreye girer)
-koza_yedek_link = p1 + "tr-tv.merihfiliz." + "workers.dev/youtube/Upe7kEomEO0.m3u8"
-koza_yedek_info = '#EXTINF:-1 tvg-id="KozaTV.tr" group-title="Benim Siram",Koza TV'
+# Sizin kendi Cloudflare Worker adresiniz (Koza TV)
+koza_kendi_link = p1 + "benimtvkoza.taylankzn." + "workers.dev/?id=Upe7kEomEO0"
+koza_kendi_info = '#EXTINF:-1 tvg-id="KozaTV.tr" tvg-logo="https://kozatv.com.tr" group-title="Benim Siram",Koza TV'
 
 sirali_kanallar = [
     ["trt 1", "trt1"],
@@ -82,8 +82,15 @@ with open("liste.m3u", "w", encoding="utf-8") as f:
     # 1. ASAMA: Sizin siranizdaki kanallari en uste yaz
     for alternatifler in sirali_kanallar:
         ana_isim = alternatifler[0]
-        bulundu = False
+        
+        # Koza TV icin dogrudan sizin kendi Worker sunucunuzu kullan
+        if ana_isim == "koza tv":
+            f.write(f"{koza_kendi_info}\n{koza_kendi_link}\n")
+            eklenen_isimler.add("kozatv")
+            eklenen_linkler.add(koza_kendi_link)
+            continue
 
+        bulundu = False
         for alt in alternatifler:
             aranan = temizle(alt)
             for isim, t_isim, info, link in kanallar:
@@ -117,13 +124,10 @@ with open("liste.m3u", "w", encoding="utf-8") as f:
                 if bulundu:
                     break
 
-        # Koza TV ana kaynakta eslesmediyse doğrudan Worker linkini ekle
-        if not bulundu and ana_isim == "koza tv":
-            f.write(f"{koza_yedek_info}\n{koza_yedek_link}\n")
-            eklenen_linkler.add(koza_yedek_link)
-
-    # 2. ASAMA: Merihfiliz deposundaki geri kalan tum kanallari arkasina ekle
+    # 2. ASAMA: Kaynaktaki geri kalan tum kanallari arkasina ekle (Koza TV tekrar eklenmesin diye haric tut)
     for isim, t_isim, info, link in kanallar:
+        if "koza" in t_isim:
+            continue
         if t_isim not in eklenen_isimler and link not in eklenen_linkler:
             f.write(f"{info}\n{link}\n")
             eklenen_isimler.add(t_isim)
