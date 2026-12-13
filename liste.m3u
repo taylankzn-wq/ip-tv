@@ -49,12 +49,18 @@ https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Cine5.tr" tvg-name="Cine5.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/0/04/20121021184707%21Cine5_logosu.png" group-title="Popüler Kanallar",Cine 5
 https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/ce0fw23r.png" group-title="Popüler Kanallar",F SİNEMA
+https://btc.zemmedya.online/hls/yayin/index.m3u8
 #EXTINF:-1 tvg-id="BiKanal.tr" tvg-name="BiKanal.tr" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="Popüler Kanallar",Bi Kanal
 https://bikanal-live.ercdn.net/bikanal/bikanal_1080p.m3u8
 #EXTINF:-1 tvg-id="FX.tr" tvg-name="FX.tr" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/fx-seeklogo.png" group-title="Popüler Kanallar",FX
 https://saran-live.ercdn.net/fx/index.m3u8
 #EXTINF:-1 tvg-id="FilmScreenInternational.tr" tvg-name="FilmScreenInternational.tr" tvg-logo="https://cosmobluemedia.com/wp-content/uploads/elementor/thumbs/film-screen-1-qgrlrm8vb8gjhoo4j5h6ctontf0f0n1yff1uhjsrci.png" group-title="Popüler Kanallar",Film Screen
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/gdndccts.png" group-title="Popüler Kanallar",DİGİNET CİNENA
+https://217.117.29.109/diginet/hls/diginet-cinema-tv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/adxuo3wb.png" group-title="Popüler Kanallar",FİX TV
+https://yayin.venomlink.com/live/mystream/main_stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Life TV" tvg-logo="https://i.ibb.co/9hCVNks/life-tv.png" group-title="Popüler Kanallar",Life TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
 #EXTINF:-1 tvg-id="Tivi6.tr" tvg-name="Tivi6.tr" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/tivi-6.png" group-title="Popüler Kanallar",Tivi 6
@@ -75,6 +81,10 @@ http://176.65.153.40:6002/play/a01g/index.m3u8
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8?sid=IUlyczhCBES7nvvwJSIycw&bvr_flags=10&bvr_ch=tabiitv&bvr_bw=2800000
 #EXTINF:-1 tvg-id="Spacetoon.tr" tvg-name="Spacetoon Türkiye" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="Popüler Kanallar",Spacetoon
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/kfv7whsz.png" group-title="Popüler Kanallar",MYWAY TV
+http://45.88.139.140/d/live/out.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/kb7vlutw.png" group-title="Popüler Kanallar",MYWAY TV 2
+http://45.88.139.156/d/live/out.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="AHaber.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="Haber",A Haber
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 #EXTINF:-1 tvg-id="Tv100.tr" tvg-name="Tv100.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/0/0f/TV100_logo.png/960px-TV100_logo.png" group-title="Haber",TV100
@@ -145,14 +155,110 @@ https://saran-live.ercdn.net/disneyjunior/index.m3u8
 https://saran-live.ercdn.net/babytv/index.m3u8
 #EXTINF:-1 tvg-id="TRTGenc.tr" tvg-name="TRTGenc.tr" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/TRT_eski_logo_%281990-2001%29.png/330px-TRT_eski_logo_%281990-2001%29.png" group-title="Çocuk",TRT Genç
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TurkFilmleriTV.tr" tvg-name="📡 Türk Filmleri TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Turkey_film_clapperboard.svg/250px-Turkey_film_clapperboard.svg.png" group-title="YouTube (Test)",📡 Türk Filmleri TV
-https://yt-proxy-yh8v.onrender.com/turkfilmleri/index.m3u8
-#EXTINF:-1 tvg-id="KemalSunal.tr" tvg-name="📡 Kemal Sunal TV" tvg-logo="https://resim.tavsiyeforumu.com/images/icon.png" group-title="YouTube (Test)",📡 Kemal Sunal TV
-https://yt-proxy-yh8v.onrender.com/kemalsunal/index.m3u8
-#EXTINF:-1 tvg-id="KurtlarVadisi.tr" tvg-name="📡 Kurtlar Vadisi TV" tvg-logo="https://2.bp.blogspot.com/-kpqcRommM2U/UPATL8vfCZI/AAAAAAAAPUM/5gLOQgni2_4/s1600/banner_kurtlarvadisi.png" group-title="YouTube (Test)",📡 Kurtlar Vadisi TV
-https://yt-proxy-yh8v.onrender.com/kurtlarvadisi/index.m3u8
-#EXTINF:-1 tvg-id="beINSPORTSArsiv.tr" tvg-name="📡 beIN SPORTS Arşiv" tvg-logo="https://www.footylogos.com/brands/assets/bein-sports-logo-stacked-footylogos.png" group-title="YouTube (Test)",📡 beIN SPORTS Arşiv TV
-https://yt-proxy-yh8v.onrender.com/beinsportsarsiv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/S3qEvDDRFnQ/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Başına Buyruk (Dram)
+http://79.76.38.21/yt/film-id-S3qEvDDRFnQ.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/sQC7GtdSTf4/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Kusursuz Tesadüf (Romantik)
+http://79.76.38.21/yt/film-id-sQC7GtdSTf4.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/fc7k5cLNdFM/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Gizemli İzler (Gizem)
+http://79.76.38.21/yt/film-id-fc7k5cLNdFM.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/TkeWw1-1uxQ/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Ölülerin Fısıltısı (Korku)
+http://79.76.38.21/yt/film-id-TkeWw1-1uxQ.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/b285hI3gAqI/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 İkinci Perde (Dram)
+http://79.76.38.21/yt/film-id-b285hI3gAqI.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/ZAzcPAUP__0/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Bir Gecelik Bela (Gerilim)
+http://79.76.38.21/yt/film-id-ZAzcPAUP__0.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/zNWNbxAcYos/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Kördüğüm (Gerilim)
+http://79.76.38.21/yt/film-id-zNWNbxAcYos.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/Cec0tU4Y4AI/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Aşk Her Yerde (Romantik)
+http://79.76.38.21/yt/film-id-Cec0tU4Y4AI.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/tXB1A33KhW4/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 İncir Reçeli (Romantik)
+http://79.76.38.21/yt/film-id-tXB1A33KhW4.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X6uutvz3N38/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Agalar (Komedi)
+http://79.76.38.21/yt/film-id-X6uutvz3N38.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/H2CXkheAlck/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Saklı Perde (Gerilim)
+http://79.76.38.21/yt/film-id-H2CXkheAlck.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/0yOSQkWmR2g/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 İhanet (Dram)
+http://79.76.38.21/yt/film-id-0yOSQkWmR2g.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/anUbw5IK6kA/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Ölümcül Zaaf (Gizem)
+http://79.76.38.21/yt/film-id-anUbw5IK6kA.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/77qlna6FD1E/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Aşk Yazı (Romantik)
+http://79.76.38.21/yt/film-id-77qlna6FD1E.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/C8N8TjDVmfk/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Eve (Korku)
+http://79.76.38.21/yt/film-id-C8N8TjDVmfk.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/VPoiT9r0Px4/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Acemi Dolandırıcı (Komedi)
+http://79.76.38.21/yt/film-id-VPoiT9r0Px4.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/tSxAPjltC-c/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Ölümcül Bahis (Aksiyon)
+http://79.76.38.21/yt/film-id-tSxAPjltC-c.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/fbpDZ6PdF-I/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Kuralsız (Aksiyon)
+http://79.76.38.21/yt/film-id-fbpDZ6PdF-I.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/B7a78Q56S5M/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Sessizliğin Gözü (Korku)
+http://79.76.38.21/yt/film-id-B7a78Q56S5M.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/-HQa1J4ZGIM/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Dolores (Dram)
+http://79.76.38.21/yt/film-id--HQa1J4ZGIM.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/IMBTiPXOTmI/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Kocamı Kim Öldürdü? (Gizem)
+http://79.76.38.21/yt/film-id-IMBTiPXOTmI.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/Mi7pkkdfgS0/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Mutluluk Tepesi (Dram)
+http://79.76.38.21/yt/film-id-Mi7pkkdfgS0.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/9OB_1j3b0yo/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Haritaların Dili (Dram)
+http://79.76.38.21/yt/film-id-9OB_1j3b0yo.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/3DmWVpwpgl0/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Altmışlık (Komedi)
+http://79.76.38.21/yt/film-id-3DmWVpwpgl0.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/PF6EiYjnZZE/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Son Dövüş (Aksiyon)
+http://79.76.38.21/yt/film-id-PF6EiYjnZZE.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/QXhuXDU2U5A/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Karanlık Niyet (Gerilim)
+http://79.76.38.21/yt/film-id-QXhuXDU2U5A.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/jEEwd9YKM2w/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 İkinci Şans (Dram)
+http://79.76.38.21/yt/film-id-jEEwd9YKM2w.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/X10quQLxxXw/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Gençlik Hakkında (Dram)
+http://79.76.38.21/yt/film-id-X10quQLxxXw.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/cRQFyWhdOMs/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 5 Parasız (Dram)
+http://79.76.38.21/yt/film-id-cRQFyWhdOMs.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/S-GgcVKZqbw/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 The Joe Manifesto (Dram)
+http://79.76.38.21/yt/film-id-S-GgcVKZqbw.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/W6pB9lIukHU/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Harita Okuyucusu (Dram)
+http://79.76.38.21/yt/film-id-W6pB9lIukHU.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/BP3_O2nUIys/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Ödülün Ötesinde (Aksiyon)
+http://79.76.38.21/yt/film-id-BP3_O2nUIys.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/qqPI2WsMfn4/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Satılık Aşk (Romantik)
+http://79.76.38.21/yt/film-id-qqPI2WsMfn4.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/__j11xKyoUE/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Şehir Tembelliği (Romantik)
+http://79.76.38.21/yt/film-id-__j11xKyoUE.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/NJ5zgqJhDv8/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Grimm Kahramanları (Fantastik)
+http://79.76.38.21/yt/film-id-NJ5zgqJhDv8.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/tJ1x9fS0Tpw/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 İyi Adam ⭐4.4 (Aksiyon)
+http://79.76.38.21/yt/film-id-tJ1x9fS0Tpw.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/qLQYD24UokE/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Bencil Dev (Dram)
+http://79.76.38.21/yt/film-id-qLQYD24UokE.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/rrgLTcjOOCE/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Kanun Ve İntikam (Aksiyon)
+http://79.76.38.21/yt/film-id-rrgLTcjOOCE.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/TlL96geUe68/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Çiçekler Ve Bal (Romantik)
+http://79.76.38.21/yt/film-id-TlL96geUe68.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/wh2sjXm2xo4/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Savaş Köpekleri (Korku)
+http://79.76.38.21/yt/film-id-wh2sjXm2xo4.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/7J9iZqS2UJI/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Sessizliğin Bakışı (Dram)
+http://79.76.38.21/yt/film-id-7J9iZqS2UJI.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/T5qaF0SCqys/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Ölüme Bir Kala (Korku)
+http://79.76.38.21/yt/film-id-T5qaF0SCqys.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/Islep152Js0/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Kampüsteki Sır (Gizem)
+http://79.76.38.21/yt/film-id-Islep152Js0.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/eR89ibcZlEE/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Ölümcül Performans (Gizem)
+http://79.76.38.21/yt/film-id-eR89ibcZlEE.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/QOF2TvWwYz8/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 İyisi Mi Kaç! (Aksiyon)
+http://79.76.38.21/yt/film-id-QOF2TvWwYz8.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/QMr4VTcD9Mc/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Gizli Plan (Gerilim)
+http://79.76.38.21/yt/film-id-QMr4VTcD9Mc.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/8XtOJWtCEPU/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Temmuz Yükselişi (Dram)
+http://79.76.38.21/yt/film-id-8XtOJWtCEPU.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/yQRnSiR_chU/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Kirli Hesaplaşma (Aksiyon)
+http://79.76.38.21/yt/film-id-yQRnSiR_chU.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/TJxgdIX8qRg/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Büyük Hesaplaşma (Aksiyon)
+http://79.76.38.21/yt/film-id-TJxgdIX8qRg.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/sg3T07NzONQ/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Mutlu Bir Gün (Dram)
+http://79.76.38.21/yt/film-id-sg3T07NzONQ.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/DTiK419fkSw/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Bir Kadın, İki Aşk (Dram)
+http://79.76.38.21/yt/film-id-DTiK419fkSw.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/A5YMEB5MZv0/hqdefault.jpg" group-title="Dizi Film (Youtube)",🎬 Ölüm Kontratı ⭐4.4 (Aksiyon)
+http://79.76.38.21/yt/film-id-A5YMEB5MZv0.m3u8
 #EXTINF:-1 tvg-id="KralPop.tr" tvg-name="KralPop.tr" tvg-logo="https://i.ibb.co/vk0bKz0/kral-pop.png" group-title="Müzik",Kral Pop
 http://dygvideo.dygdigital.com/live/hls/kralpop
 #EXTINF:-1 tvg-id="NUMBER1TV.tr" tvg-name="NUMBER1TV.tr" tvg-logo="https://i.ibb.co/sybLTBG/nr1.png" group-title="Müzik",NR1
@@ -189,19 +295,21 @@ https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
 https://live.euromediacenter.com/fashionworld/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FMuzik.tr" tvg-name="FMuzik.tr" tvg-logo="https://i.hizliresim.com/jlxsgnqw.png" group-title="Müzik",F Müzik
 https://stream41.radyotelekom.com.tr/stream/m3u8/1632c450b50fcb279d0b3cba7aa547f0/1632c450b50fcb279d0b3cba7aa547f0.m3u8
-#EXTINF:-1 tvg-id="kick.cordiseps" tvg-name="🟢 Cordiseps" tvg-logo="https://files.kick.com/images/user/28526594/profile_image/conversion/a3c622b7-c82d-4578-9263-d571e2f06dd0-fullsize.webp" group-title="Kick",🟢 Cordiseps
-https://fa723fc1b171.use15.playlist.live-video.net/v1/playlist/CogGuH5CHDfy_lgj-ZxfI9ReBzMryMpntj6_HXZ8JgCEpDy_EGhVI3iydLPO9tDxp6kF1IadRsNJMhdmXBX-ofNFv7UcWprOJX3Y7auLUz3i-diLjtVGaqDSedAl4n1n2qplgp5KxeY81v8cc87DSjnXDzy5aDDUC98yfUpm78HNBPFqjmtEJPUXGOBrC1uGgvK67h0IWlylgXRbUmEp8l3z0Jj4J7oTAMpj0zu9ZFbPmYos8ful0YvWaMZp8OZUdCntKc_D1Rq_mBy3jh8D06dwQvA058cndBuOYUdQoybrcsXedPVQFUxkzmxu1qcprt2s8vm7X6KxyHfoxZSjd9fMN1hAtl1IBWYCTp3w2VOh_vnqJ6VwAM0DtgNfp1ID4V972mPll7xKVCYd7SoMIBvh3RxxNtbkL3bJuWpMV274bSqzBp5fle4T6WwZgXoB5evm6-UraRTRB0CU1A9V4EhRrWhejnYSkSkZDasaCv4wGGxy60r6Qlq8Ms2olNegtKH5pmnxHQHx2U2RElWb2EsNrmsmSyF3aroSVW-csJwllz_b_UryETlrd8aTioQd3e2JcWlgXKA22GDvSRZmA0-bpKz0zMfxZ4Z3l6imC12a0Eg5N3XK1ywUwRdpt01K-IBNKK2uOAvc9EuHrqYIzD6DXCslO4m6tKzhXDB5bLeXvBI7ECXVXxdc5QWCdxvEebprk4k2-tKRkXE02K0pY0l8fZ2UD14DZrLeU58b-8kh8IZ5KGiniNxzj36v7INtlnHtVXQf9_Ui-W0aqjCOiH5JUTHqaoZ5PVJuNnwB5n6VEaQADKCIpkRnElsPbKr-qnHuWPKTKoBq2ht96giN7di4wkxv5P3vK0AlTn9U6joGY02ze39bz5DACEhxnhf-3mv4Fifnx6K1VOs5il3re7S9O7yS01AgYoHQfUjcy2aNWusBeqIWf2O2E56mtE_W5I-AxFi2ERPqOdScDoYXPZlC4ga6ODUQxAjzEze6po1ouZFbfj-y5_UjhW8FfDSw4WGnDj8L0QNyqpwaDFHvpTl4CdIO_WNZwSABKgl1cy1lYXN0LTIw4hA.m3u8
+#EXTINF:-1 tvg-id="kick.mithrain" tvg-name="🟢 Mithrain" tvg-logo="https://files.kick.com/images/user/32423480/profile_image/conversion/a16d9953-93be-45bf-b12a-b002c890f7bc-fullsize.webp" group-title="Kick",🟢 Mithrain
+https://fa723fc1b171.usw23.playlist.live-video.net/v1/playlist/CpAGpbbdgSfAHTe_9Xp58JA9NXtcm8PWvtvCI-fA-Ywobg-lUO-gI-29kjnblvlcwGBo7v29hCGDXedJkiZ2mHVp_fMwayjThfD2umP-g5Yfpnak_iyw42_w3ZMblDYhwklO7tLocF4ra9H3OJAFy5UqcefM5DA-9HfunALbZetzQzaGeFpRoUmsZ_M0HklgIRAFb5BfeusYsG0o0YFtXZUSm6hy8iuUkoT1RIFLbHyoKtDew-lPuzEwdjCimPXx01qEBcV3NTsrGs0eOMgI2n_IZJFp3FJORlZcZayK3DUyDpvGyADpqk0h-xtgA23UWMj_1XDCnPspLtgvdnPNiy5h72KUWxu6L3-hC9BhHp_fz5Qwu1UFdhMNOJyu-SAaF4bu4XURZEsQwI6F-FFzJn9K5OlXABnm2eYeBr4JEqSWikBm4aFFa0usUcVb6OqmwG78AXfsyU81KA-EDWkLVWXoCph9wyJDV2nwmpB_j35VUjt_U0yLT5hLhV0Tbka5zYPc2LeDvkJeeQUbRT0yu8GEDWgs1l6NmeCBCRbUvM1CvSeK6lvZEnT_qV3mIrJ8MIeTtO2kv2iEhoyXF6oLRHRpXdsYI1ZsNCICb0Hq8ifBJRKZkz5LHFM2KBVK3S_fkMo3QLLcYPPYIo0pl6NYpVlRvuQOjsAeaNSPuBsoqw8O3f_qc19H4FfsFpP40k8Md2hPbMd3z8aF26EdTKn9BeD5D4D8rHdZ3lR2MR3vgRtERtposHt1rvSBMgIMyakpaL4glSVrkfCSZCvxGzCy7eW4AuQbirUwa_tLoOYTXsubs7anSYEN5HYJ3PQD_zoNeHK3Ax7M8F8H8heW9rNNBIKkBPcdT-MGckQpWLvJivHf1R61wc3dYBmc9LLYCIMq2yIBUD0jR3NvE3Td0ZfEQjTie6IIlv0YqM42r025hSW7KMZ70pJNBfmOf_4Zuf1LzvFRpcf6SPteRjMPb4AkYYOtUQmkJzUQXpawb_jNN7AgSw8Ek6_3j-oAAnNUeJWKDAM8gwGj6VEaEdx31pLhQO17qRoM8hn8ucj8z9omm2eGIAEqCXVzLXdlc3QtMjDkEA.m3u8
 #EXTINF:-1 tvg-id="kick.miafitz" tvg-name="🟢 Miafitz" tvg-logo="https://files.kick.com/images/user/26401243/profile_image/conversion/f63ae9cf-53da-48d8-b7f2-df634244caa8-fullsize.webp" group-title="Kick",🟢 Miafitz
-https://fa723fc1b171.use11.playlist.live-video.net/v1/playlist/CocG40Gx6K1MkT2WpJIUoOLonol-AlkngRCnY2QkdopSlUt3OKGJSJo96SF9CMI_vsYG3mC17SGV2Yq0mC6Zqn1hY1qc7zQhM72XJi77kZvXThwHexEW_GuY-LGifGJkGK_tGJmqqNf31FyjTJxSpkOA6fV-5QhK7gX_Cw2Ze1m2fzbn-9p2s6BhS5Q2NEaUY2ZIa7BweND5mJnCiUdmlPdpJk-apdZ1eP0Zaz60eVYU0JidCm5dpcudEZaAyNvElU0loch5nRnfYZedXrc3sM9SKeHZv2lCxhTPK53_kLWaDFpimE4oIJXkGbAS1vuRxV92XsrIbvij0nXW0n35JukUrL-eTGfjPzWAvmomieSC7qiAW7lo3KEu6x__HFEXtMV62BMam535wNmU00c_jlunsK_bIyvVTsMgqewzWoMnf2tkQN_QfpucJzHQkU5XA3gAZKj70dPqcoPw2JHHmHTvWNTP8wlV1g3dDlt0LgULF7R-x3BAomiueUK18s4vt-YHZqO4V22a6DHHerULjcdAWPe1b-CJevwzK9v8YQ3qInkag7KfGGnjZ4f_ec7ke3IpiB4o65-YFuzS0sZzt3CqUYHyU-j_EWfMuFk0MLlnsCT9xxzOUlcjir_to_pT3v69sDiLYDdjS-thZTnYf2yEe8Dt50_QWFGq0bG2WNcOpQZZGd7khCzTzx5tiyclFDx9WXX2fi_r5dKspdZBecAxvX_1mqp0t7Z4NiOz9YLs9igwK6tPOSDwEmeEm11soNXYDk6yelvUJScLNk1kLnXCoABVMJGtO0iXL4fkz_OYqKeUzCdOkASLu5SG5kMNs5zeKIUSJi2pKVwv-9f4SEZ8BUd70y99w0RhQFB6ND-t1n_qvH2l7cmX8S_keTfICrtDrlp1g4gqjUaW3noDnC-SXXhW3JHdXfwNPEDPdA5VYNHeSR5soOwtIKr_txmE0FCXNqiEa4zZhTEL-sEAII91qadlYqd1unjbrPv-1bFCCg5Jb1dLUTfIVMy3_DmTZSikM0PpHdDw3xoM7fIVAoKhpK-BdquLIAEqCXVzLWVhc3QtMjDiEA.m3u8
-#EXTINF:-1 tvg-id="kick.uthenera" tvg-name="🟢 Uthenera" tvg-logo="https://files.kick.com/images/user/7647446/profile_image/conversion/0b68d46c-9043-4b0e-9b3a-e13ec6b6e96b-fullsize.webp" group-title="Kick",🟢 Uthenera
-https://fa723fc1b171.use15.playlist.live-video.net/v1/playlist/CocGhw2o7DIt2htUB6nmxQqqbM2pas7cwBH-V3WvArOcP0dWXm1Ucvk4AxAIziVxT9tc8vwtsdXkvf0_VtWiO4-JYlhE-kXfSkuomz1zWEFGTnYENkzWliPCxm87-vVMjs4zO7yevs_RbBIN3qki5uz0ID4EJeK0ibzqVrdzahqVfn8qjyGGPOuVGTLzpI4kfccbujO0dDjpmTimHb1OYpAz4uIG0_JiNzgAE-l5RMjrVjoKXSRpY_TUK3KZAAyepKj4UpeHxDAym3IAVuPt1E4kh8urxmpMY2uUNBsfqneHjBqSBmpsGELq96FBBjmU-jIwdjNqvKIr85gnh93cFP0wteeNJ0CCx1sccs2jCgP0Cfu4QLN1yg3sldPFf7i4fquJtwdLslbv2ub0cwAXLrwfbd5lBYAj-MW5qHAC3200HSvmVTmonY1EtjFJUdDKfyJc4NEboa3HsNN3FjJJFWd4Ljo2ItelndDkMix4IZTBFaWagtOZex5g6KLPVTZQEKlbyyvaBjro8AvP80AXcLOq5eDeglk_OouqdViITFXIizsC3YWdOH8eiNJbwo1_Asd66xbS8awHfJ_oxnnOdRuv9-AjVPKfHAMbpIKOVZW2TRmUhNk7IwhwywMzebQwg6f4s0c0pE8eU3d84MF1Y6PTxMxQe0ClAQqj1LkoL3J9JUsCL0__OCs_W1Ss8oH1Je-GFd9T4c5JQblKelbtcVLtrkhybAWFZAcbClca_4pTpv7nE6yqp9XxjgwNAvTpNuvXhjwMVdZ6PEK3BtPPOX2L2oE_8-vuLvgijRYK800KeTJ7r8e6xQY1U0ZVYkbmUlCRB6RC7k0OTf6enwCTR4wCnvhav9HmJHUFsW20CtKZcC2DgzkG6VH1bd2OnB7M-Rc_VxpXEbePYshhhkiM0rxK5vxKxSNEKpYwDIhqMvezik6VgOCWjHbnI9G90bsAAa_lZ7vh77_vDjXm07kd7GXK3hw1Yqr4lF7jBxiB_jmGlfV23ot5KsZuorxiBWgwFumuVUZimr_SmhoMIFwbOjg2QYjmGL2OIAEqCXVzLWVhc3QtMjDiEA.m3u8
+https://fa723fc1b171.usw23.playlist.live-video.net/v1/playlist/CpAGeMAZQ4uAJihD4LOU3ZfITtKzJAFs0f2jC5Ff6QRuMnyQonNwpxGouz6m99xBO_KzX-K4bOqTM8RZLJiFuXeR3wLLjQ4WpzObP1vLZ90DkGzXknQtyIwF1NFY8tzJSHON1B0vajmWArlhLDlT2pMF9aDpHo52NAail44DGm92Vsms0IH35G_CBdj2AKSyFfJseAiGXae3TEe48Fg8gK-FnsSlGU2eLKPu80AHudntrUUWYhGDa1fAEc-cMhdRc2WVaH3ppk9pzc398_ysi0Ozs-FQ8rllq1EKnoV5kIRmzl4O0aroq0dLAFRmghc1UJ-Fh3yLttVmL-jyz3ZaeKNSq2--8jtFhNyztrxBR8UySA7rUHx_-yBaLpYRbmi3E5DdV5LlvMhX8-DxjDiGw9KJrqE3171Y_AKAnDumi7aK6hTOObXd28miJPijfOVR0r5T1_mPsw40oxIl0YNqg2py1NhhQ4WmmjkFZG2rOoIScN3Xxt4jS9IC96Pjd2gZjj77URlCq82A5votWia5oCcbsULaritTseKvqc7M0TEFsnojiVV8-_EuJsCUXiXgzQxXFIoAMphHeG1tzYDDJFhqrvpZF5hjDIZk2Vsb8gQ1AEdtS0dzAJpLw5loPKO-K_8hgzVkH249ts7VSMdRPnUB-MFpYEiqhkivdRz0aO2i_drGNgA_IUozK928pt-yKkQleO9rFdEdcXssdb5C2Pzs5laF53c3eW1uP84O5yAEXTGHmYzI_Uc3m5TEyxSdDyKvkKaHYpijNEThbWcsX6_9vjzoMpuoLpVXoLnk9Sm1bMOVpy9V6sanIsYuzSbPnsaJM-CLHDonnNkttVq-mGn-9q1gQsHgRicqk-m6HxMeYNnxeSMiluBHZaO3HUFx9lFZovkwXrnbe06T1Awgme5iEy5ejjzUlSE7wHNCATzb4nrKP6JJo4l0ddKi4ZpamB3W4k6jCUoiQGJjFTnrcjbkVs6yyYs4skGU_bTtypLgVmv0iu24k-6gm2VhL95Goh0TPbDPDfOFD4RaWUDY1tz_eBoMdOiumqqOJpUyKRuZIAEqCXVzLXdlc3QtMjDkEA.m3u8
+#EXTINF:-1 tvg-id="kick.cansupadre" tvg-name="🟢 Cansupadre" tvg-logo="https://files.kick.com/images/user/28192748/profile_image/conversion/aac7ee01-87df-41e0-9d0c-a4f4c94987c6-fullsize.webp" group-title="Kick",🟢 Cansupadre
+https://fa723fc1b171.usw24.playlist.live-video.net/v1/playlist/CpEG2HIeHblJyYJK6Gg6AYtj3yZ8QGvMN0Zne-M-RHO9xM1LgLwMasBXRQ7Voheq8DqPrJtnNOcdioLxZkiqsz7DgqJoaVHu1GOciXDpQWmHLi-P-Oplym-ALVCUX_RnTtML6dMmsEJLO9RxGOc1K671DS4jAPPoxCprfv_3q8-bY_z3rTSHdcaBjb1eAryMGI-VlqnrIhA4y8pVsh6yAbsX-Q6zQwZm2cZtk4DeVz7dK8bsyppZ69eCB7p_e_uFkXI1_Bg_fRKublP23dt-sVaZFIjsuinq3MAmYGAYmm18WKe5PNqKahjGBPRmp1xrTQqljkJJrUOHtQy7Ni10sK5QAIqfIjWSnzfBgIr0-TqWmzewF1gdF1CZrlsi-brJl1HbOCkzmtVsn9MFf68AKxjS8KndBFXYgiD3F2MzVGwbr0HplJUP7n4yLLbrfIFVfBI3w3ffbN7IIJuUKh0ALXk6PSQLW9F7ZiOGE-SPY45dJzOEO3kLjA92ngvHW7IqWOzch-U-el1kcXLjMrD-7azadX3ic8-j8sw9hbTlxjvICLgpRbDIVeqe-7AGsFZb8jX9xz2mf82REvRAjSjYARzwD1jX0O9dDKiiz8JEfm2PF2NHGtgZtvGBOc2F_c1TdLEBvavBjLu-6Z7fbmdzBxarD64y3rcpALhAVjO2md1KB5v1l54Pnj--2rvu-kUORh-xgFdlJUL9dQlVhn_DjdXNtouRdQLBdtWAoj4tbvqF1yfGRE1_DYhQeu7TCVevYSlKPn3fXdZJtjvaUlT1ef6GLAGrH9hR9M1krL8LusdaT5MYufoM8Bea75pETdWmBerHdyZm492yQCT6QSiZ3D7tRl_N0iD3yjzPiOHRDpUhblbwFGAwgVWd4UTud184B0xpVvrgPEW4R2xp4QRAfBoJRJV1yUjwuxB-4zKYfLGwd5IPamRNOW6CfUaDnP7xOK8UbkVWSFlEtOS9KcW5U6TQs_dk8RXVYI55ubtk2ipAlK4NYYSFRG8BghSM3EnKzyDmJ0X6xYCT-O2KNe4nyRE_61saDL7iPywYfYAPXmTXgCABKgl1cy13ZXN0LTIw5BA.m3u8
 #EXTINF:-1 tvg-id="kick.sizophren" tvg-name="🟢 Sizophren" tvg-logo="https://files.kick.com/images/user/49097/profile_image/conversion/770b3d9a-3f45-4032-90af-0050606a6e31-fullsize.webp" group-title="Kick",🟢 Sizophren
-https://fa723fc1b171.use12.playlist.live-video.net/v1/playlist/CocGDFW-aWe5gV_5q8hYlfxOAE-BoYD4bj_Oj-RNfDR1XUKJgeV23Etu15QZ5i9e7SpxL42gtnTl_px3_nILo_9mVgmmgAg3jhd0uyEnkvL-bPg5R4JJxKqkEj6EC5d_nfNMhpTp5Xk-hHGZxuTvK8rvav0OQpS81_aQodKqMv-Ykq3sfrU3o7uWlw3AtKnzlCnVax1rSMDeARw3F252nBCY1RQydeRU1u_Ypl7WY_o2QbR_hpKUxwyyVIzTq975WjE-XuE3D90QayXCZMYpxOH4B_EpVMS3MKRGl6YqePjylyP8vKp0DS-5q-iYje7ayPX7B51I3aDps_6CUNyVGlEjn3gGDsUTGNKyVc5f5RDV7KJ1wra_QDOa9CX1cd46pcbAuqxUsSssKCx2WJx9NkmekOG1IjTu05WtEwNcpT2A1YuIvD1k5219lsVQTgw80Oop02oqBd5D-bU0laEZ1JSr0bPPx8gj8g6zAmuX2lradWyD-TM7_K9tqUb71GNV_Qx-QteA-b0eSsWda45eZ4PdU1lQWc1W64_3Y8Lj2CwynOrOq2iuQcP6fg6dfK6Qskqnh2J5M0c96WFiMA8qvNDRGNIkwv3lK1ugby_G7yrw1ar91P4UmsHaHTC4TnLYdgaypwxmYwaZG7wS0sJkuCnMYhdHhtRoYYpfiaFWcMTOAsewUtRdJ-6Q4bHxbK0OopqsoFZRP0IF7Dsbf-Or3thTH6NGAcCQN-wvSyvp4PAM7WfUSk1pt4S3vBwLkEiN7-FROVmD9-bCMjRO7PLJIYrnGOA--wLNtv-E3NsSyxpMfk73nrKDpred32mxyLIhJvfMkI83mFTM6PPJ2NHWEzgmQBkwrfIoFzsFYAx7yMNU7PHL6v5liCtiPLZe-xjEJ67zSRXaImPFXWDw4ojMkH0oVK7P7m32G85eE-0BtUJDCd6VDfQtSRA4x05O5t9rjHtEiXI91CnkVleoOWd3Iji4NgT94cptlb_Z9VqniNxJ_lxPS2yT2zUS0babWWfp1BCVd3jPi0hVbRoMrgbxdzJRHdzYOsBzIAEqCXVzLWVhc3QtMjDiEA.m3u8
-#EXTINF:-1 tvg-id="kick.zetsu" tvg-name="🟢 Zetsu" tvg-logo="https://files.kick.com/images/user/26382164/profile_image/conversion/b3b2e5ce-acf1-45c0-99e1-ff928092d06f-fullsize.webp" group-title="Kick",🟢 Zetsu
-https://fa723fc1b171.use14.playlist.live-video.net/v1/playlist/CogGDv6xUiLCFYJT3EKFN6mt0pZpLwKaJXUtMgkij0F1I9VKreFYzf7FHaMf7F3iZ9ejJ1hR5RGMQOZg0JsNXhY56nmOsaRCcCXSX8dZ2iVCPJRVg71QudS8DTL2vVW_Q-yLWDjw59DcGBit87NGU8BKnxr5VYMm7iD2hJBUlaqe6fjWu1ZEg96neoi096idI81fkmf77K3cRvWZ5RDP3exHX1LL16Crg5TNWvSQPeH3TnGWQMTkRGsMgfVXq0E9Ie0CaY0cl9lfe8JRu2uSvudZ2b-jTbj1sma7tVUWHUiFzhcE-TVYHnnodKamhUyi4YWoEmcuge-zFS93Dhy2tYzFUonnmPUyvEIB82Za6RPhZx6dq2YeU9spPI7Bca65XyyegPkX7v0SSLuZHXsrVi7b7Zvm1PPjpykgZnkUL9aN6WMTQMNbzPzgdBtB_khrI0UnYQL6P60BLS7D4kc8EUGcPcrFUi2I4DA1qE7a8z0kEBJ69NfITFXuPeHsNxfpsDT8acCDyzLASM1LQABH87tZoYUx0jVVg7o0IEKmirG_4JKMZHFXrn00JJF21NSzBIkDT1J6PGtLBx5Ajq4cvr23c7XSK6s9km64q8rWYP-VY4r4AtswI3TOshFrOMkCQP42b-HyXHKl1jQlaaOT6WlbMwqfYiv1-nAmUCZSs1kO3g9Lkv-nfoLOH5TWx2EqZVNXswgKdqh3BfUkd1Xx9szTWzLRiMiOcZ0QR6IrSa6M4GGhpRqXN-sO8vEIxtX6Mf22A9dmUo-Xqz71M-ropfFtyPKrXKo6DdCfXYwi4AtJKaYb7fFo5sjKKZcLrqhH55gUp5F_jHPEcBfaDqd4aNmp6KSZmv1SNunXPgj41mIRBMHa0u9myu8f3wWxSQbhg4myywY6_2rvlXww8RAzqUop3gMQyCaB4lbAwRQE8Cx_NrdI02n_f3944FQ5FC5k2l3Vcshq5f9h4MrqAByJgFaQb-zL_ZtAR9iQ13xoVdFZR31T2mywkKyjtduXB_TOOd3l_XKDAFTR4IEaDIJyr9RBYTiSoLUPKSABKgl1cy1lYXN0LTIw4hA.m3u8
+https://fa723fc1b171.usw21.playlist.live-video.net/v1/playlist/CpAGRFmpdIJlMolX2vaOcmOV_Teim3iOcdbIgdcbX9Ksu2u30QLPeQHOfg5sqpf9Ku_3Q5LM6J3rJWGYm0efcvWd2_s2LhNl82LznwiXv7ijxwFLKc18J0YxJAzzv2NdqeNrMQGCI8OG3wzoDsPw24PKjvonvYzKgjE6ClMtXLSSKZtX2JmFPgAc_c_qfWHWDzyPn17MlnBgYE0HkXEuad4GAVFRgRWcwsQ-Ci9IZOo6rf8GaX5v-JM5skNEnfkwouQxMHSMj1xUskMljtT5e8qv5872UVLs7E33cMhk-EBWa7vQp9djHcflW40ZLHwvAuBQiAOCQjC5MZpZKJbvqK7zMfg41YI7cnowjyoQ1O8gEQjFZQX1yS46fRaUTgfnO-4O2VLwXJAjCNKNY6mU4z4h-DKLPTobeiss-7knTEe58dgxeR8jKSm0LeEJO2HIoeC4zSUWPz3qbbsWbPR9I2e5sogzVPgeDzpzuIk6fHFC49aBQFU1Wp2CuaiYm4GKUxioQ8y_Qk8c1YXgr49aHZjyJREIyv_oLNTWfrcGd07PLY_ZKD30USilnLcghoxxV1mIfwAx41xSJWLSwljXX87Oi5Ef3Zuw5ihtLXD_NLYc-I7pm_b4Co2P6adaJdCYdkm-PQ4HCZeMHbnmINezfh_jb2qKKvI2UYkv1DB8QPUkSt3YXpo1DGJJ24kkCUBEjFQskmhc7yHTBNn134VDbuTNjgJcwCiJ1FuLfzLVh6Ybn-ZLbY0WuuYsyLHXrpPpFZ7twHc41UEKTEqeDHxPLhW59lAPyGUQZyHrHDzhJxzeEqsmG06MCbzYAqAFxVYcLEOkaG2I1EBMUvHfIYzcYS9lqoMDdVq3suQoZD6YB_xIyvi1uC3IDQYfjhq0cTLbJVnimBil6X0Yj_2zIUGYYzUZPEirZR8piv4nerWkSfFYg9-wARxfln_WmWpCbyooQofJfzIHmkOUxJ1LFPh6Jy_ZkVo4LVBORC4d8UoTRXQC8CyvZS80lIyE_ih9cQygO4Bee1Pj6zL5HmxKw7jUL5YmPBoMMqxkulhy2BvhO0DTIAEqCXVzLXdlc3QtMjDkEA.m3u8
+#EXTINF:-1 tvg-id="kick.candystack" tvg-name="🟢 Candystack" tvg-logo="https://files.kick.com/images/user/26932341/profile_image/conversion/e89e96f6-27c9-49bc-b50b-6af8431f3fa5-fullsize.webp" group-title="Kick",🟢 Candystack
+https://fa723fc1b171.usw21.playlist.live-video.net/v1/playlist/CpAGiTC2zwiXdYBm3acZFktU_vGnnerMe3GEU-0H5VCn-iJMmLbNsQMk4hiUtYBXFKk_KF0eIgHRoFTMgYfxRGFrSwnGAyV72sgnvvGd4Gvch2V2kjDC111K1hLTQVCzvE_HjAjguHnjRYk498SiBoTeG5h4RNighzy3UxbTlEB-GxAJ8Co4Tk7uV2-wXMCsKu6K1Q5NUAcTKTYX3nqFD_5z_XywvQd-AG1HTfG4GuYsWJ8t1Xn4ZBVqGazTfhdZOFO0-IRvvCnr6LrzRtTv8X8tnivVK9in97epY3ZwMlsZ4CDMBtUbP-pc3niBvsrrTyynZEfq2jkNUelwI5T-oMJU1OGkU4ksDwIbrpTlIUMQ3ZNGdZSKZ4v583uTslks_eX3iWDVQBhthrp1iGepJiB0fFlT9Se5y3_-zXj7pEVYwjZ-lDVh1XOUyt9syidEC4dCAgr4Tx4AuVfmN0oNqXV-oRyCjzsnXSqWCIsQc9fYH7oENcY0jd8x0etOacmhpLKWvq8mzB--O6NjoR4tvrqdYU0yXkAYlQ_JUYSmKOgVMaqmbRRh3Kwtqy0SKSp5ATVLCFr4-SrejgX_r1Xs-21CC0B6k8QN3Lb08rUE1txCxhCZekJCF_RRO3qu9TsDHWeQSOfQ9JIsXTqAeaE92f7L90bVupAtUbfs0OJN2rcteZXz_Np2aFzjRTYZXFPa1Om4ewhRUSwvVr_mipTM9-0JQAk6JY58HAssSQW32Z9B41S7RAwJRvQ-4AwdMlIVOo9y_4QrtSEkLb_RIvzckWO4kZ-G0A6kgsp_9dHPFbi2ZtJg0RmvEMs-Hg-IB9-EUozvkehZ1vwNBXaalcTn7qVI3vB0C4dlFeyQvXCHvoMC1OSJWNLBtUa6OIU237e7z6tFq6CJL5g4Yntz1XAfCHhFLCo7bhrF9qhmsuw8oVmfMq6xX26T2xITBe81kxJTH05GGnGIgxugmcrcsiJQIJgpvB6INVqlEeHBeJocvmthO_GRWiEjBygZvFNNl26Z7NSEPQKP9QLsF1OqYUN509R7DxoM6RWcMy5yqsgdmymlIAEqCXVzLXdlc3QtMjDkEA.m3u8
+#EXTINF:-1 tvg-id="kick.imortaluz" tvg-name="🟢 Imortaluz" tvg-logo="https://files.kick.com/images/user/29338658/profile_image/conversion/ed0c977c-82f3-44f9-8031-eff7cceacd65-fullsize.webp" group-title="Kick",🟢 Imortaluz
+https://fa723fc1b171.usw24.playlist.live-video.net/v1/playlist/CpAGqFOLwi9-CoyqFaZJSbA8c4q5OB8t4HhvXn3frifkta6YjXa3cKGQ6kAnGqg5avmkBaSjbnzhj3oGDQSd7sKfM5hoH_4RFwq6fqxGFYc9n7jvwRvHLUiIS5Arsd8xl0keyrZzOACjuaUOrH1O7SSLvrIKdgqdu1q2_26_0lsND_VzeK6PPnnrQPszHrwEu5anPRcaufMfFR8xlb0p_Oc8GqkdBH12s5IuDs_xmDGI2anlvrzlw9Vs8l302dfV1BXHhDQNjIA-UzPcFEJlnSpHIDPHRfwkeFj4O9RFwjigbTzq8jLIkdbrbcZRmkTakUKx2ZFzOYzrHMq8wQwmJdTFLPcshdwPCMMdZXsTmZDftu5To68730z1xeiOgcGao9bpQKTiLYKwVp3gKYsWjBPNCFf3zeLjgPJTt2lEq9e9_pS5vW8dJNIAR99zbYtkk2HWGJtftIj7L_br6-I3zZqdsi7quEE9-Qy3oF4QMES9JV65ZW6PjObGEpvypRnSfWnfvwUor4O8Vjmr-UQUc3ZUVSz4E-6tGcXubzZQPKsmcoTwftw-dAxVNox5REtabDa1LQXAcs0eHkIeWOLoq4Kd-4gBXNzSVj16FAVIiFJZjG9T0jCV5ZroHsP1vWdkIucPLBwZShBT-Z_YwJ6E_DltL9qxgYtn9ad1ddJZpq_dHWma22k8CowjYgxeKMeBclNHYscu9RNn3iJyZt4CSsequrCy0jYUxOKDGN8OuG6-Xttzl3eor_Gc2AGan2YQwKg_C497Fur_gtvgqX4zwFVs8Y4twnJJ6VrHfTqRfhddDjyFu5qzCGgkpwh5a6yL5iQ7ZIlNA3xFlcJMk1H1xfjOy7i6yaGFQzEzmaNWLYBv_Z2CBjoTU_U0h3bErNH0XafZ-Z5_HBB3qzumtQ0yuUIucKrDUmER2vyJ_f6JXtOuZAt83YrSDv56N939UTGuIW10MyfZo8-qZ8aebG8P61vBPswME7_euUMleqJMZO5lc96iC-iILNwwnAJMp7wDJ4W5ftcl0ly4IWw5IzkhFYn47xoM54hrxPvkJ1OuBZCTIAEqCXVzLXdlc3QtMjDkEA.m3u8
 #EXTINF:-1 tvg-id="kick.muratabigf" tvg-name="🟢 Muratabigf" tvg-logo="https://files.kick.com/images/user/42885917/profile_image/conversion/51f7280b-ba08-4a11-8c3e-5157980208a3-fullsize.webp" group-title="Kick",🟢 Muratabigf
-https://fa723fc1b171.use16.playlist.live-video.net/v1/playlist/CocGsXoyk2lM7BDGsmpaae94xveRtDWe0uLleO0c-rI3W8qemblvpzLiPEA5-m63P0ZvEV9ZjD6qG5Qr1foBVOMvkPxI-WhyYDk8Fr44Tb71wYpdfMG34zRD-9JuMUt7A8Z3NYJDn5Q5M15AqL7HQVv4SAszPI8lb8fi9WZI2NbgfdxXFsJSAA-jfZwSUQr0jD1svzOjnAUgfsoIAYyJCi7rPIo-dECfQ4bVmAT63HfwApDQpJLobfjtGaaGypZAZmawfEyfUtTYfrQM79ruVLHXlz4EVWVbOi0K4ww3BE8Hx5TCEonWzCxJ3ZkUrYI420e34F7fQfEesBU9DjicPwE_Jocp4EUDb9U9o3jUE2UAsuZ_QjnfTU-fTsHPOCV0G5JJeu_GZJxPTaWnR3KK2OX3TjithKPDAFgXna9713nWeBWMpry-hVLRJn4uQcUQzbW8GRC19u62I5PVYOinUYHkP5M6zYxGv9E9eEvlL_74Qeo9R7Ec4NjKmtyGfYAFztJEFD4ycQ16hlBGwZE_5-vaER3LfEYjTBvBjerAkyQQMveqQ-_cKmStPVqMWm8pLAwW4VhUvVIe2pldW2nwvfZs4PMoOrjwoCtx7ZtA73dwmsAm47j4PoJgtwdMBsRxMtdD68PpwuUnIONhJ-ylcq0DzHjtmx0eTftnSiP_wEr3yWl9xswfWWJX0VHZr7aKrAAhNn0wgEf9LhnnvaZ-LIXKa-2IEY69lgDB6v5Z9SXb2qKx06JKGSp23dif68mSNbglNehMPx7j4ugg6UVjUNDc_v_Pe8J1N3I-qRc5OUluxH3N9CH_UJ4YSLI2eBwAJn3vEPHGKrZ1KhIMThEMNnb3Phod19yR_7bMGtEe3xhkMKW3voWAxSH8a36va4oZlpN5jyYJMfI4LrfOT5Pdyveoamjs_INmzgF-WRnvtZvoGV8kFcPnoki6swU3zBSXgZ8FTWt582DxY9AKs8FZwU5jEfY-HYCO1-zE04Q-W9h8o-p6uTUDc0-R-QMLJ2DwV9OzGfBv4LQOTxoMb0UU8kl8GFGQdNh_IAEqCXVzLWVhc3QtMjDiEA.m3u8
-#EXTINF:-1 tvg-id="kick.hyukatft" tvg-name="🟢 Hyukatft" tvg-logo="https://files.kick.com/images/user/48235495/profile_image/conversion/fcb113c9-e08b-4595-8b53-05ab82ecf7cb-fullsize.webp" group-title="Kick",🟢 Hyukatft
-https://fa723fc1b171.use14.playlist.live-video.net/v1/playlist/CoYG3xASD0EfP-QTsBXjUd6SoJ1fcEg0Y89X3_9u1Lc4JRKHfJmH5sDD2bMjJm0foOe3uQ7SMGkvk4QRyOS7ry8Oe4TQnDbX7sqUJBQXiAD0unT6CmJGfq4GIU47pATGqnU9MQt4-KFRNK0sbU22scTTJ0NpWkDIDCVVWJd4zgs4S55kSBxbcgFaeOXm-bCMlAEfaui3GNlNuE3aDb46i0pv79Gar7rMOEll4XNIuniEcS91BG8s3mE7X24oeyvEIjo_kFXr-aVaS4ATdk9gXwu6PpikNIMVWSctzYcggl_EX0bx14brCYW56uGRog0Z65BKxJa9ZvbaqgQGdqJ81Cafxb2FDvRKDqV5bgAl6fRsq9BycaepWR8zLie35B6LXX0AZHNBF0DTA9FZN4rE4o3x538hwhOhVaM9UwdoSXz_r4PMXm_xbCWFiFJ3UckoCqi32X39lum8LJCwd02Jgdf-svDMmg-_JFX8cozfEG_sS7h3FBsKN9tRJsN6iSGm1mbUYCM7sRI19GEI6VV0eDz9AN5377wUR8jjXAmj3a15Xwj1YnqtKRGFNhJiyqgtUisny_fppOEYsxaTFnfdekRy2l4juqx8094AGekfHigLP4K5dbFu8X2e4X35xYVvaDKHK0u0zZQqjZwsTTeRI-YyZavnUY9rXf9m_Ft3bL-f0_Rls0kqm1ifsjrOAWdibwWZWsGJZKUtUKzLjukYfbaACJBEajD5Zf8x7fSzXgj04scIhoCQULX7JCDzAXjw6ANwXqq_5yQVikTrp6Zhs4Se4gAL2xfAkoFJLyuCMM9VnD7CF3uoiTyRDNFZBVsYSjFwRirL7FSHcAyOsucsw1tLUc7cKZlTmIULpcm84fVbkwdC7RLMclJzklJtnVoyjq64d7oyQI2M1Mf4XnF_Q6UWHtOsW6jukUgFrJaDLMjW9sG8hHuTI_0DPL7826jnpJlmu63OWa0fNMAsogYXT6szUccu09JfUw7WgnwxglMA9oZQaDsuksj9vj1bsNDDzYiE3WAnN_RtGgxhD6I_EQV5XwkgNj4gASoJdXMtZWFzdC0yMOIQ.m3u8
+https://fa723fc1b171.usw22.playlist.live-video.net/v1/playlist/CpAGbCv5rcz0mEDRPTyAutiNs9TCnOqAkC5oP5qu6wQHIgdIZQpZCNzdOwcN_T_VAkvqp7XHLr0WoYPycsUqL0myaMs6hWtT3CYuFBqsuwG3bDNleqel5YewHZyBGx-cFPfI-mkCHOmA5gY0X_bDaU1MhY0uYrgsLAQqnM5UrwoEPtNlhYa6cIgkn-nColbPmSO8-JdbTJwVKsBhNPhqtvXxPk7B_Eh67vnbtR0eovBxg-rvEMrRe43mglrYW3odad0PFYWzpXQxfKXglWZj6-SsE_F69p8MvUPL8y1uDT99wdTJSpJxBk7hVg_lw624nq5YuB2oMLZdXbhnppGAeltBqx-60t89OcPjt2sUaXbPE4R2UYiYB5h9iTTAuACkA8oBSxEbsM4afZGkhV7_KhU7uFW4jwZCtaTMjyPEGC0eYVz5u85zCSDjaagWRZNPVaXJTfaBbl70OOMJmDEcNaDxcvGDyEVn1sRdxGwEy98ky2wEfMUdPxJbxmqKnH4QnuF4AYobidJaLlQWaWYi4o3xhcfarIV3wYggMWomc0JvrqVCvTsb-P4GVDPAF56MIzbr7vqjy2Ft5-eHg_-Aj8Ku7SDcGke2ZC2eG27mU_czXTcu7Hmtg3i1PCa9HN9fBC2aUYsPwuFMTIyke2U-_pmnZAeY0-tRSRCRqlIeON_I89Of-WvvK9LpGF72oD8NDQK_iL7qEwimqvwueVaIB6uMEE20z2SwX1TGZLzDrNl8h1bw7y4i3Hy0aHJxXvYvd4psv78ldkhFHyMQY000BIpyWN-5NPfnFIp2QGTIY6ClvEHfhkkCnycARBqNPWKebE0HWWvDoL0z3SF1RmBKHfmDfucZzlrd8Gt_IvETAhGj52n07583YAVjxCRvK-9W3QMrW9eR5_0bgTHwgKE0P_-wZ4NsTeuiB0w5BXcRvlzC3NLzaeI2GNdJbcAebbQS58oaThIz0ipOWpbW9UTZalvrSPhsE59daTmjm2MsGduVJs2WW1dXbAF88rWCkKpPv9FQiRwSRCTCcbnDrUgBU3mDexoMCzQ5EIgw7BrlBWttIAEqCXVzLXdlc3QtMjDkEA.m3u8
 #EXTINF:-1 tvg-id="kick.jahrein" tvg-name="🔴 Jahrein" tvg-logo="https://files.kick.com/images/user/26616760/profile_image/conversion/97866306-2c85-4e3b-8c36-d96188451489-fullsize.webp" group-title="Kick",🔴 Jahrein
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="twitch.turkogluu" tvg-name="🟢 Turkogluu" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/748e527f-5171-4498-9a98-50827639e58b-profile_image-300x300.png" group-title="Twitch",🟢 Turkogluu
+https://usw23.playlist.ttvnw.net/v1/playlist/CqkFfDo0Xa2cUFg0--kPjjDK7sb9sknUr_Xi9jwKjdqYZtrKZAhngP1O6PXR3zIzuW06T08eKRMG7FDixCccTcSa55u0A65B0kNtetdqry9uBqJjq5WnCrCGGmWD8EnUOxv71pvdSid8UZI7XfqtAn4s2n6U_fMIfIjKbK13qy5GBcVq5xaUcZil-d-yLhK8DVUBFC9ApLYGSXZMf1ybB0r5r6qi6CF_QIrt4BOkIDE6_KpV4cqH-cYtbm9rTG_Ml4L2Gmwsunv6b1ZQn525zP9zSMtkkOwMLJOkd5iynXUgA62lEehKpLrM4Z5gd7VPJqdpbbKLihPxFQzgzxr0e-QGrS3LnJgZ-BTkCZ8CLbfhjbAfcuEeegO72MjhPIDR31c4YereEfBDnNWsPLc_TYfCJNq87mswN-3ohZKfNnbRiYZxKDv4bg4EmTNDlOF1s77NY9pECvqVkckEJINaLROw0rio9WrpGdXQmeNp7bTHLfsCmk4YXDvkmWhEYIOeljsM7k9aGYTPMJP0eJynLQtK8e421foq3nuielzzJkFtmfLaopJzrgzDlfsBdeD-9-rfZCsFbPDqSwX50Q5vrrYW7Pqyc2r22P196SmJAV9OkNvSSo8NjoZZa964MvMN1hfSl4PFLHX9uoz6ktk1WGz44mdH7-smkuS7JVKCDOfcTyCLamV89iozCErwDQZYLxeFsUXA9YB5h7cLNP1BqouEzrow_uDv3uVlJf227LANQUfNns1Z3NRA5mgaD_jyOkKPedQ03CaDqEaZqjFqA5toj3l9bqKo6SKU17qAwynnEtLEl_SYIhcwYFzmLk1_oYOITtOFiK6eHn0UCNgy2k2oDI63H3Hil7gEEczsyGALbJpsuHOgNzlEcJ8bwJr73RD5eKMEtDiO_V6JGgx6XiGhPf3VZQTfqZ0gASoJdXMtd2VzdC0yMOQQ.m3u8
